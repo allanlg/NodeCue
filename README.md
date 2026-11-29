@@ -16,6 +16,10 @@ For Windows, download the latest `NodeCue_<version>_x64-setup.exe` installer fro
 
 Installer binaries are distributed as GitHub Release assets. They are not committed directly to this repository.
 
+## Node:Cue 1.2.1
+
+Node:Cue 1.2.1 improves marker navigation and Note Cue titles, and fixes a crash caused by other installed ASIO drivers and interface freezes during rapid Go commands. Projects remain compatible with 1.2.0. See [the changelog](CHANGELOG.md).
+
 ## Node:Cue 1.2.0
 
 Node:Cue 1.2.0 adds markers on audio cues, Dual Playlist with a second Playlist bus, and Go To, Time and Note cues. Markers and both playlists can be controlled by MIDI, OSC and Stream Deck plugin 2.2.

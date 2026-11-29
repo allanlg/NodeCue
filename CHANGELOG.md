@@ -1,5 +1,35 @@
 # Changelog
 
+## Node:Cue 1.2.1
+
+Published: 2026-11-29
+
+### Improvements
+
+- Note Cues can display their title in Small, Medium or Large size, aligned left, centered or right. Medium uses two rows and Large three; the Cue Subtitle uses the remaining row.
+- In Cuelist, the Left and Right arrow keys go to the previous or next marker of the Cue shown in the editor.
+- Pressing Previous marker again quickly keeps going back through the markers, from the keyboard, MIDI, OSC or Stream Deck.
+- Marker labels on the waveform show their keyboard shortcut.
+- Dragging a marker on the waveform now follows the mouse movement from wherever it was grabbed, instead of jumping to the pointer.
+- Marker hotkeys set to work when their Cue is selected now act on the Cue shown in the editor.
+- Opening Dual Playlist now fills Playlist B with the last playlist shown there, another playlist, or a new one, so tracks can be added immediately. An empty Playlist B offers Create playlist.
+
+### Fixes
+
+- Node:Cue no longer loads every installed ASIO driver when opening an ASIO device. Other audio software drivers installed on the computer could crash Node:Cue, even while idle or after switching to WASAPI.
+- The interface no longer freezes when many Go or Back commands are sent in quick succession.
+- Audio Cues, Pads and Playlist tracks saved without a file are now shown as missing.
+- An empty window no longer flashes briefly at startup.
+- In the light theme, Stopped at and Resume remain readable on an inactive selection.
+
+### Reliability
+
+- Audio processing keeps real-time priority, and WASAPI playback uses Windows Pro Audio scheduling, reducing the risk of dropouts when the computer is busy.
+
+### Compatibility Notes
+
+- In Cuelist, Left and Right arrows now navigate markers. In Pads, they still move the selection. Custom shortcuts are kept.
+
 ## Node:Cue 1.2.0
 
 Published: 2026-11-27
